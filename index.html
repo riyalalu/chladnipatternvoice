@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Reactive Chladni</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/addons/p5.sound.min.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+  <body>
+    
+    <div class="main-container">
+      <!-- The P5 Sketch -->
+      <div id="canvas-target"></div>
+
+      <!-- UI Section -->
+      <div class="ui-section">
+        <div class="instructions">
+          SPEAK INTO THE MICROPHONE (PREFERABLY EXTERNAL) FOR CLEAR SOUND INPUT & OUTPUT.
+        </div>
+
+        <div id="ui-controls"></div>
+        <div id="info-display">Waiting for audio...</div>
+      </div>
+    </div>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>
